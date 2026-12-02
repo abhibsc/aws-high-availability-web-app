@@ -23,4 +23,4 @@ To build a reliable and scalable web application infrastructure using AWS cloud 
 
 ## Architecture Diagram
 
-![AWS Architecture](aws-architecture.png)
+![AWS Architecture](aws-architecture.jpg)
