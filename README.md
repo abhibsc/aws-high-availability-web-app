@@ -20,3 +20,7 @@ Created a web application infrastructure using Amazon Web Services (AWS), focusi
 
 ## Project Objective
 To build a reliable and scalable web application infrastructure using AWS cloud services.
+
+## Architecture Diagram
+
+![AWS Architecture](aws-architecture.png)
